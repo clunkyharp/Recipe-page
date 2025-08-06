@@ -1,0 +1,99 @@
+@import "tailwindcss";
+@import "./fonts.css";
+
+@layer components {
+  .flex-start-center {
+    @apply flex items-center justify-center;
+  }
+
+  .paragraph-font {
+    @apply font-normal text-base text-stone-600 leading-relaxed;
+  }
+
+  .title-font {
+    @apply font-bold text-4xl leading-tight text-stone-900;
+    font-family: 'YoungSerif', serif;
+  }
+
+  .second-title-font {
+    @apply font-bold text-3xl text-amber-800 mb-4;
+    font-family: 'YoungSerif', serif;
+  }
+
+  .accent-title {
+    @apply text-xl font-semibold text-rose-800;
+  }
+
+  .table-row {
+    @apply flex justify-between py-3 border-b border-stone-200 last:border-b-0;
+  }
+  /* .preparation-list {
+    @apply space-y-2;
+  }
+
+  .preparation-list li {
+    @apply flex;
+  }
+  
+  .preparation-list li::before {
+    @apply text-rose-600 font-bold mr-3;
+    content: '•';
+  }
+
+  .ingredient-list {
+    @apply space-y-2 pl-6;
+  }
+
+  .ingredient-list li {
+    @apply relative;
+  }
+
+  .ingredient-list li::before {
+    @apply absolute -left-6 text-amber-800 font-bold;
+    content: '•';
+  }
+
+  .instruction-list {
+    @apply space-y-4 pl-6;
+  }
+
+  .instruction-list li {
+    @apply relative;
+    counter-increment: step-counter;
+  }
+
+  .instruction-list li::before {
+    @apply absolute -left-6 bg-amber-800 text-white rounded-full w-6 h-6 flex items-center justify-center text-sm font-bold;
+    content: counter(step-counter);
+  }
+
+  .instruction-list {
+    counter-reset: step-counter;
+  } */
+}
+
+:root {
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+
+  --second-font: "YoungSerif", serif;
+  color: (255, 255, 255);
+}
+
+body {
+  margin: 0;
+  min-width: 375px;
+  min-height: 100vh;
+}
+
+button {
+  border: 1px solid transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+ul {
+  list-style: initial;
+}
+

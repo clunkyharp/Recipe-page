@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png" />
+
+    <title>Frontend Mentor | Recipe page</title>
+  </head>
+  <body class="min-h-screen grid place-items-center bg-stone-100 md:bg-stone-100 p-4 md:p-8">
+    <article class="max-w-2xl w-full bg-white rounded-3xl overflow-hidden md:p-10 shadow-lg">
+      <img
+        class="w-full h-80 object-cover md:rounded-2xl"
+        src="/assets/images/image-omelette.jpeg"
+        alt="omelette image"
+      />
+      <div class="px-8 py-10 md:px-0 md:pt-10 space-y-8">
+        <!-- Заголовок и описание -->
+        <header>
+          <h1 class="title-font mb-6">Simple Omelette Recipe</h1>
+          <p class="paragraph-font">
+            An easy and quick dish, perfect for any meal. This classic omelette combines beaten eggs
+            cooked to perfection, optionally filled with your choice of cheese, vegetables, or
+            meats.
+          </p>
+        </header>
+
+        <!-- Секция времени приготовления -->
+        <section class="bg-rose-50 p-6 rounded-2xl">
+          <h3 class="accent-title mb-4">Preparation time</h3>
+          <ul class="preparation-list">
+            <li class="paragraph-font">
+              <span class="font-bold text-stone-900">Total:</span>
+              <span class="ml-1">Approximately 10 minutes</span>
+            </li>
+            <li class="paragraph-font">
+              <span class="font-bold text-stone-900">Preparation:</span>
+              <span class="ml-1">5 minutes</span>
+            </li>
+            <li class="paragraph-font">
+              <span class="font-bold text-stone-900">Cooking:</span>
+              <span class="ml-1">5 minutes</span>
+            </li>
+          </ul>
+        </section>
+        <!-- Секция ингредиентов -->
+        <section class="border-b border-stone-200 pb-8">
+          <h2 class="second-title-font">Ingredients</h2>
+          <ul class="ingredient-list">
+            <li class="paragraph-font">2-3 large eggs</li>
+            <li class="paragraph-font">Salt, to taste</li>
+            <li class="paragraph-font">Pepper, to taste</li>
+            <li class="paragraph-font">1 tablespoon of butter or oil</li>
+            <li class="paragraph-font">
+              Optional fillings: cheese, diced vegetables, cooked meats, herbs
+            </li>
+          </ul>
+        </section>
+        <!-- Секция инструкций -->
+        <section class="border-b border-stone-200 pb-8">
+          <h2 class="second-title-font">Instructions</h2>
+          <ol class="instruction-list flex flex-col gap-4">
+            <li class="paragraph-font list-decimal">
+              <span class="font-bold text-stone-900">Beat the eggs:</span> In a bowl, beat the eggs
+              with a pinch of salt and pepper until they are well mixed. You can add a tablespoon of
+              water or milk for a fluffier texture.
+            </li>
+            <li class="paragraph-font list-decimal">
+              <span class="font-bold text-stone-900">Heat the pan:</span>
+              Place a non-stick frying pan over medium heat and add butter or oil.
+            </li>
+            <li class="paragraph-font list-decimal">
+              <span class="font-bold text-stone-900">Cook the omelette:</span>
+              Once the butter is melted and bubbling, pour in the eggs. Tilt the pan to ensure the
+              eggs evenly coat the surface.
+            </li>
+            <li class="paragraph-font list-decimal">
+              <span class="font-bold text-stone-900">Add fillings (optional):</span>
+              When the eggs begin to set at the edges but are still slightly runny in the middle,
+              sprinkle your chosen fillings over one half of the omelette.
+            </li>
+            <li class="paragraph-font list-decimal">
+              <span class="font-bold text-stone-900">Fold and serve:</span> As the omelette
+              continues to cook, carefully lift one edge and fold it over the fillings. Let it cook
+              for another minute, then slide it onto a plate.
+            </li>
+            <li class="paragraph-font list-decimal">
+              <span class="font-bold text-stone-900">Enjoy:</span> Serve hot, with additional salt
+              and pepper if needed.
+            </li>
+          </ol>
+        </section>
+        <!-- Секция питания -->
+        <section>
+          <h2 class="second-title-font">Nutrition</h2>
+          <p class="paragraph-font mb-6">
+            The table below shows nutritional values per serving without the additional fillings.
+          </p>
+          <table class="w-full">
+            <tbody>
+              <tr class="table-row">
+                <td class="paragraph-font py-3">Calories</td>
+                <td class="paragraph-font py-3 font-bold text-amber-800">277kcal</td>
+              </tr>
+              <tr class="table-row">
+                <td class="paragraph-font py-3">Carbs</td>
+                <td class="paragraph-font py-3 font-bold text-amber-800">0g</td>
+              </tr>
+              <tr class="table-row">
+                <td class="paragraph-font py-3">Protein</td>
+                <td class="paragraph-font py-3 font-bold text-amber-800">20g</td>
+              </tr>
+              <tr class="table-row">
+                <td class="paragraph-font py-3">Fat</td>
+                <td class="paragraph-font py-3 font-bold text-amber-800">22g</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </div>
+    </article>
+
+    <div class="attribution mt-8 text-center text-sm text-stone-600">
+      Challenge by
+      <a href="https://www.frontendmentor.io?ref=challenge" target="_blank" class="text-blue-600">
+        Frontend Mentor</a
+      >. Coded by <a href="#" class="text-blue-600">Amir</a>.
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
